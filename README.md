@@ -8,7 +8,8 @@
 
 Fill in a form, get a working configuration file. Configo generates **Dockerfiles**, **Docker Compose** files, **Kubernetes** manifests, **Ansible** playbooks, **backup scripts** and **web server** configs (nginx, Apache, Caddy), with a live preview and one-click copy. It runs entirely in the browser.
 
-**Live demo:** https://ghostland-dev.github.io/configo-generator/demo/ · **Documentation:** https://ghostland-dev.github.io/configo-generator/
+- **Live demo:** https://ghostland-dev.github.io/configo-generator/demo/
+- **Documentation:** https://ghostland-dev.github.io/configo-generator/
 
 ## Generators
 
@@ -59,4 +60,6 @@ Released under the [MIT License](LICENSE).
 ## Author
 
 **Ismail Mouyahada**, Software Engineer and DevSecOps
-[GitHub](https://github.com/ghostland-dev) · [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/) · [Website](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
